@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CiraAndreasLab7.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30"
+            Spacing="20">
+
+            <!-- Imagine personalizata -->
+            <Image
+                Source="andreas.png"
+                HeightRequest="180"
+                Aspect="AspectFit" />
+
+            <!-- Titlu -->
+            <Label
+                Text="Cîră Andreas"
+                FontSize="28"
+                FontAttributes="Bold"
+                HorizontalOptions="Center" />
+
+            <!-- Text relevant -->
+            <Label
+                Text="Student la Informatica Economica (ID) – FSEGA.
+Pasionat de dezvoltare web si aplicatii mobile."
+                FontSize="16"
+                HorizontalOptions="Center"
+                HorizontalTextAlignment="Center" />
+
+            <!-- Buton simplu -->
+            <Button
+                Text="Aplicatia mea MAUI"
+                Clicked="OnCounterClicked"
+                HorizontalOptions="Fill" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
